@@ -16,3 +16,4 @@ jobs:
           python url-checker.py
           python github_stats.py
           python -m unittest discover
+          python cli.py check --url [https://github.com](https://github.com)
