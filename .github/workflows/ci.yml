@@ -15,3 +15,4 @@ jobs:
           python folder-stats.py
           python url-checker.py
           python github_stats.py
+          python -m unittest discover
