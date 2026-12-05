@@ -1,2 +1,2 @@
 name = "Pritesh"
-print(f("Hello {name}, python is working")
+print(fg"Hello {name}, python is working")
