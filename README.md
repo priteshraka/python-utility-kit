@@ -4,4 +4,4 @@ A collection of command-line Python utilities managed via an interactive launche
 
 ## Usage
 ```bash
-python main.py
+python main.py```
